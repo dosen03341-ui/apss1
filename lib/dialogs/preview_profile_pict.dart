@@ -4,7 +4,7 @@ class PreviewProfilePictDialog extends StatelessWidget {
 
   String imgFile;
 
-  PreviewProfilePictDialog({required this.imgFile});
+  PreviewProfilePictDialog({super.key, required this.imgFile});
 
   @override
   Widget build(BuildContext context) {
@@ -14,7 +14,7 @@ class PreviewProfilePictDialog extends StatelessWidget {
         height: 400,
         decoration: BoxDecoration(
             image: DecorationImage(
-                image: ExactAssetImage(this.imgFile),
+                image: ExactAssetImage(imgFile),
                 fit: BoxFit.cover
             )
         ),

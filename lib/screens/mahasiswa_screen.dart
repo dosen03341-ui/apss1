@@ -14,7 +14,7 @@ class _MahasiswaScreenState extends State<MahasiswaScreen> {
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
-      padding: EdgeInsets.symmetric(vertical: 14, horizontal: 14),
+      padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 14),
       child: Column(
         children: [
 
@@ -24,11 +24,11 @@ class _MahasiswaScreenState extends State<MahasiswaScreen> {
 
           Container(
             child: TextField(
-              style: TextStyle(
+              style: const TextStyle(
                   height: 1
               ),
               decoration: InputDecoration(
-                prefixIcon: Icon(Icons.search),
+                prefixIcon: const Icon(Icons.search),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12.0),
                 ),
@@ -87,33 +87,33 @@ class _MahasiswaScreenState extends State<MahasiswaScreen> {
                   _generateRowDataPoint(Icons.calendar_view_day_rounded, mhs.NIM),
                   _generateRowDataPoint(Icons.email_rounded, mhs.email),
 
-                  SizedBox(
+                  const SizedBox(
                     height: 4,
                   ),
-                  Divider(
+                  const Divider(
                     height: 1,
                     color: Colors.black,
                     thickness: 0.8,
                   ),
-                  SizedBox(
+                  const SizedBox(
                     height: 4,
                   ),
                   Text('"${mhs.judulTugasAkhir}"', textAlign: TextAlign.start,),
-                  SizedBox(
+                  const SizedBox(
                     height: 4,
                   ),
 
                   Row(
                     children: [
                       Container(
-                        padding: EdgeInsets.symmetric(vertical: 8, horizontal: 10),
+                        padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 10),
                         decoration: BoxDecoration(
                           borderRadius: BorderRadius.circular(12),
                           color: _warnaStatusCard(mhs.statusBerkas, shade: 200),
                         ),
                         child: Text(
                             mhs.statusBerkas,
-                            style: TextStyle(
+                            style: const TextStyle(
                               fontFamily: "Montserrat-SemiBold",
                               letterSpacing: -0.5,
                             ),
@@ -125,7 +125,7 @@ class _MahasiswaScreenState extends State<MahasiswaScreen> {
                             Navigator.pushNamed(context, "/mhs-detail-screen", arguments: mhs,);
                           },
 
-                          icon: Icon(Icons.edit_note_outlined),
+                          icon: const Icon(Icons.edit_note_outlined),
 
                       ),
                       IconButton.filled(
@@ -184,7 +184,7 @@ class _MahasiswaScreenState extends State<MahasiswaScreen> {
                               //   desc: "Apakah anda yakin ingin menghapus data pengajuan mahasiswa ini?"
                               // ).show();
                           // },
-                          icon: Icon(Icons.delete_outline_sharp),
+                          icon: const Icon(Icons.delete_outline_sharp),
                       )
                     ],
                   )
@@ -202,12 +202,12 @@ class _MahasiswaScreenState extends State<MahasiswaScreen> {
     return Row(
       children: [
         Icon(icon, size: 15,),
-        SizedBox(
+        const SizedBox(
           width: 3,
         ),
         Text(
           label,
-          style: TextStyle(
+          style: const TextStyle(
             fontWeight: FontWeight.bold,
             letterSpacing: -0.3,
           ),

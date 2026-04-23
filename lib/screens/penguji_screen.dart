@@ -14,7 +14,7 @@ class _PengujiScreenState extends State<PengujiScreen> {
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
-      padding: EdgeInsets.symmetric(vertical: 14, horizontal: 14),
+      padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 14),
       child: Column(
         children: [
 
@@ -24,11 +24,11 @@ class _PengujiScreenState extends State<PengujiScreen> {
 
           Container(
             child: TextField(
-              style: TextStyle(
+              style: const TextStyle(
                   height: 1
               ),
               decoration: InputDecoration(
-                prefixIcon: Icon(Icons.search),
+                prefixIcon: const Icon(Icons.search),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12.0),
                 ),
@@ -49,7 +49,7 @@ class _PengujiScreenState extends State<PengujiScreen> {
                   onPressed: () {
                     Navigator.pushNamed(context, "/tambah-penguji");
                   },
-                  child: Text("+ Tambah Data")
+                  child: const Text("+ Tambah Data")
               ),
             ],
           ),
@@ -99,33 +99,33 @@ class _PengujiScreenState extends State<PengujiScreen> {
                   _generateRowDataPoint(Icons.calendar_view_day_rounded, penguji.NIDN),
                   _generateRowDataPoint(Icons.transgender_rounded, penguji.jenisKelamin),
 
-                  SizedBox(
+                  const SizedBox(
                     height: 4,
                   ),
-                  Divider(
+                  const Divider(
                     height: 1,
                     color: Colors.black,
                     thickness: 0.8,
                   ),
-                  SizedBox(
+                  const SizedBox(
                     height: 4,
                   ),
                   Text('"${penguji.keahlian}"', textAlign: TextAlign.start,),
-                  SizedBox(
+                  const SizedBox(
                     height: 4,
                   ),
 
                   Row(
                     children: [
                       Container(
-                        padding: EdgeInsets.symmetric(vertical: 8, horizontal: 10),
+                        padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 10),
                         decoration: BoxDecoration(
                           borderRadius: BorderRadius.circular(12),
                           color: Colors.amber[200]
                         ),
                         child: Text(
                           "${penguji.kuota.toString()} kuota tersedia",
-                          style: TextStyle(
+                          style: const TextStyle(
                             fontFamily: "Montserrat-SemiBold",
                             letterSpacing: -0.5,
                           ),
@@ -137,7 +137,7 @@ class _PengujiScreenState extends State<PengujiScreen> {
                           Navigator.pushNamed(context, "/penguji-update-screen", arguments: penguji);
                         },
 
-                        icon: Icon(Icons.edit_note_outlined),
+                        icon: const Icon(Icons.edit_note_outlined),
 
                       ),
                       IconButton.filled(
@@ -196,7 +196,7 @@ class _PengujiScreenState extends State<PengujiScreen> {
                         //   desc: "Apakah anda yakin ingin menghapus data pengajuan mahasiswa ini?"
                         // ).show();
                         // },
-                        icon: Icon(Icons.delete_outline_sharp),
+                        icon: const Icon(Icons.delete_outline_sharp),
                       )
                     ],
                   )
@@ -214,12 +214,12 @@ class _PengujiScreenState extends State<PengujiScreen> {
     return Row(
       children: [
         Icon(icon, size: 15,),
-        SizedBox(
+        const SizedBox(
           width: 3,
         ),
         Text(
           label,
-          style: TextStyle(
+          style: const TextStyle(
             fontWeight: FontWeight.bold,
             letterSpacing: -0.3,
           ),

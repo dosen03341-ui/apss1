@@ -18,7 +18,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
       resizeToAvoidBottomInset : true,
       backgroundColor: Colors.white,
       body: SingleChildScrollView(
-        padding: EdgeInsets.symmetric(vertical: 50),
+        padding: const EdgeInsets.symmetric(vertical: 50),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           crossAxisAlignment: CrossAxisAlignment.center,
@@ -46,7 +46,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
             SizedBox(
               width: 320,
               child: TextField(
-                style: TextStyle(
+                style: const TextStyle(
                     height: 1
                 ),
                 decoration: InputDecoration(
@@ -65,7 +65,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
             SizedBox(
               width: 320,
               child: TextField(
-                style: TextStyle(
+                style: const TextStyle(
                     height: 1
                 ),
                 decoration: InputDecoration(
@@ -84,7 +84,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
             SizedBox(
               width: 320,
               child: TextField(
-                style: TextStyle(
+                style: const TextStyle(
                     height: 1
                 ),
                 decoration: InputDecoration(
@@ -103,7 +103,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
             SizedBox(
               width: 320,
               child: TextField(
-                style: TextStyle(
+                style: const TextStyle(
                     height: 1
                 ),
                 obscureText: passwordVisible,
@@ -135,7 +135,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
             SizedBox(
               width: 320,
               child: TextField(
-                style: TextStyle(
+                style: const TextStyle(
                     height: 1
                 ),
                 obscureText: confirmPasswordVisible,
@@ -160,7 +160,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
               ),
             ),
 
-            SizedBox(
+            const SizedBox(
               height: 30,
             ),
 
@@ -168,6 +168,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
               onPressed: (){
                 Navigator.pushReplacementNamed(context, "/login");
               },
+              style: TextButton.styleFrom(
+                  backgroundColor: Colors.black,
+                  fixedSize: const Size(329, 50)
+              ),
               child: const Text(
                 'Register',
                 style: TextStyle(
@@ -177,10 +181,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
                   color: Colors.white,
                   letterSpacing: -0.6,
                 ),
-              ),
-              style: TextButton.styleFrom(
-                  backgroundColor: Colors.black,
-                  fixedSize: Size(329, 50)
               ),
             ),
           ],

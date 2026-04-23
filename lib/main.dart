@@ -13,10 +13,12 @@ import 'package:siptatif_app/screens/tambah_pembimbing.dart';
 import 'package:siptatif_app/screens/tambah_penguji.dart';
 
 void main(){
-  runApp(MainApp());
+  runApp(const MainApp());
 }
 
 class MainApp extends StatefulWidget {
+  const MainApp({super.key});
+
 
   @override
   State<MainApp> createState() => _MainAppState();
@@ -29,16 +31,16 @@ class _MainAppState extends State<MainApp> {
     return MaterialApp(
 
       routes: {
-        "/login": (context) => LoginScreen(),
-        "/register": (context) => RegisterScreen(),
-        "/lupa-password": (context) => LupaPasswordScreen(),
-        "/reset-password": (context) => ResetPassword(),
-        "/main": (context) => MainScreen(),
-        "/mhs-detail-screen": (context) => MahasiswaDetailScreen(),
-        "/tambah-penguji": (context) => PengujiTambahScreen(),
-        "/tambah-pembimbing": (context) => PembimbingTambahScreen(),
-        "/penguji-update-screen": (context) => PengujiUpdateScreen(),
-        "/pembimbing-update-screen": (context) => PembimbingUpdateScreen(),
+        "/login": (context) => const LoginScreen(),
+        "/register": (context) => const RegisterScreen(),
+        "/lupa-password": (context) => const LupaPasswordScreen(),
+        "/reset-password": (context) => const ResetPassword(),
+        "/main": (context) => const MainScreen(),
+        "/mhs-detail-screen": (context) => const MahasiswaDetailScreen(),
+        "/tambah-penguji": (context) => const PengujiTambahScreen(),
+        "/tambah-pembimbing": (context) => const PembimbingTambahScreen(),
+        "/penguji-update-screen": (context) => const PengujiUpdateScreen(),
+        "/pembimbing-update-screen": (context) => const PembimbingUpdateScreen(),
       },
 
       title: "SIPTATIF Mobile",
@@ -48,7 +50,7 @@ class _MainAppState extends State<MainApp> {
         textTheme: GoogleFonts.montserratTextTheme(),
       ),
 
-      home: MainScreen(),
+      home: const MainScreen(),
     );
 
   }

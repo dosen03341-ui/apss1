@@ -1,6 +1,4 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 import 'package:siptatif_app/datas/models/mahasiswa.dart';
 import 'package:siptatif_app/datas/models/penguji.dart';
 import 'package:siptatif_app/datas/penguji_data.dart';
@@ -48,11 +46,11 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(label, style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17, letterSpacing: -0.5),),
+        Text(label, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 17, letterSpacing: -0.5),),
         const SizedBox(height: 5),
         SizedBox(
           child: TextField(
-            style: TextStyle(
+            style: const TextStyle(
                 height: 1
             ),
             decoration: InputDecoration(
@@ -72,17 +70,17 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
   
   Widget inputPenguji(){
     return SingleChildScrollView(
-      padding: EdgeInsets.all(20),
+      padding: const EdgeInsets.all(20),
       child: Column(
         children: [
 
           Container(
             child: TextField(
-              style: TextStyle(
+              style: const TextStyle(
                   height: 1
               ),
               decoration: InputDecoration(
-                prefixIcon: Icon(Icons.search),
+                prefixIcon: const Icon(Icons.search),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12.0),
                 ),
@@ -99,7 +97,7 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
             ),
           ),
 
-          SizedBox(
+          const SizedBox(
             height: 23,
           ),
           
@@ -114,7 +112,7 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
               FilledButton(
                   onPressed: () {
                     Navigator.pop(context);
-                  }, child: Text(
+                  }, child: const Text(
                   "Kembali"
               )
               ),
@@ -124,7 +122,7 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
               FilledButton(
                   onPressed: () {
                     Navigator.pop(context);
-                  }, child: Text(
+                  }, child: const Text(
                   "Kirim"
               )
               )
@@ -157,34 +155,34 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
               _generateRowDataPoint(Icons.calendar_view_day_rounded, penguji.NIDN),
               _generateRowDataPoint(Icons.transgender_rounded, penguji.jenisKelamin),
 
-              SizedBox(
+              const SizedBox(
                 height: 4,
               ),
 
-              Divider(
+              const Divider(
                 height: 1,
                 color: Colors.black,
                 thickness: 0.8,
               ),
 
-              SizedBox(
+              const SizedBox(
                 height: 4,
               ),
 
               Text('"${penguji.keahlian}"', textAlign: TextAlign.start,),
-              SizedBox(
+              const SizedBox(
                 height: 4,
               ),
 
               Container(
-                padding: EdgeInsets.symmetric(vertical: 8, horizontal: 10),
+                padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 10),
                 decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(12),
                     color: Colors.amber[200]
                 ),
                 child: Text(
                   "${penguji.kuota.toString()} kuota tersedia",
-                  style: TextStyle(
+                  style: const TextStyle(
                     fontFamily: "Montserrat-SemiBold",
                     letterSpacing: -0.5,
                   ),
@@ -201,12 +199,12 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
     return Row(
       children: [
         Icon(icon, size: 15,),
-        SizedBox(
+        const SizedBox(
           width: 3,
         ),
         Text(
           label,
-          style: TextStyle(
+          style: const TextStyle(
             fontWeight: FontWeight.bold,
             letterSpacing: -0.3,
           ),
@@ -218,7 +216,7 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
   Widget contentDetail(Mahasiswa mhs) {
 
     return SingleChildScrollView(
-      padding: EdgeInsets.symmetric(vertical: 20, horizontal: 20),
+      padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 20),
       child: Column(
 
         children: [
@@ -235,7 +233,7 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text("Berkas", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17, letterSpacing: -0.5),),
+                  const Text("Berkas", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17, letterSpacing: -0.5),),
                   const SizedBox(height: 5),
                   Container(
                     width: 320,
@@ -246,12 +244,12 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
                     child: Column(
                       children: [
                         const SizedBox(height: 20,),
-                        Text("Buka Berkas"),
+                        const Text("Buka Berkas"),
                         IconButton(
                           onPressed: () {
 
                           },
-                          icon: Icon(
+                          icon: const Icon(
                             Icons.upload_file_rounded,
                             size: 40,
                           ),
@@ -267,7 +265,7 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
             ),
 
 
-          SizedBox(
+          const SizedBox(
             width: 320,
               child: Text("Status Berkas", style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17, letterSpacing: -0.5),)
           ),
@@ -275,35 +273,35 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
           Row(
             children: [
               Checkbox(
-                value: this.value,
+                value: value,
                 onChanged: (bool? value) {
 
                   setState(() {
                     this.value = value ?? true;
-                    this.value2 = !this.value;
+                    value2 = !this.value;
                   });
 
                 },
               ),
-              Text("Diterima"),
+              const Text("Diterima"),
 
 
               Checkbox(
-                value: this.value2,
+                value: value2,
                 onChanged: (bool? value) {
 
                   setState(() {
-                    this.value2 = value ?? true;
-                    this.value = !this.value2;
+                    value2 = value ?? true;
+                    this.value = !value2;
                   });
 
                 },
               ),
-              Text("Ditolak"),
+              const Text("Ditolak"),
             ],
           ),
 
-            SizedBox(height: 10,),
+            const SizedBox(height: 10,),
             _contentInput("Catatan Untuk Mahasiswa", mhs.catatanUntukMahasiswa),
 
           Row(
@@ -314,7 +312,7 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
               FilledButton(
                   onPressed: () {
                     Navigator.pop(context);
-                  }, child: Text(
+                  }, child: const Text(
                   "Kembali"
               )
               ),
@@ -324,7 +322,7 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
               FilledButton(
                 onPressed: () {
                   Navigator.pop(context);
-                }, child: Text(
+                }, child: const Text(
                 "Kirim"
               )
               )
@@ -340,12 +338,12 @@ class _MahasiswaDetailScreenState extends State<MahasiswaDetailScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(label, style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17, letterSpacing: -0.5),),
+        Text(label, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 17, letterSpacing: -0.5),),
         const SizedBox(height: 5),
         SizedBox(
           child: TextFormField(
             initialValue: val,
-            style: TextStyle(
+            style: const TextStyle(
                 height: 1
             ),
             decoration: InputDecoration(

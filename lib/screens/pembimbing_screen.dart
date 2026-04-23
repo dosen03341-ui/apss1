@@ -1,8 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:siptatif_app/datas/models/pembimbing.dart';
-import 'package:siptatif_app/datas/models/pembimbing.dart';
 import 'package:siptatif_app/datas/pembimbing_data.dart';
-import 'package:siptatif_app/datas/penguji_data.dart';
 
 class PembimbingScreen extends StatefulWidget {
   const PembimbingScreen({super.key});
@@ -16,7 +14,7 @@ class _PembimbingScreenState extends State<PembimbingScreen> {
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
-      padding: EdgeInsets.symmetric(vertical: 14, horizontal: 14),
+      padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 14),
       child: Column(
         children: [
 
@@ -26,11 +24,11 @@ class _PembimbingScreenState extends State<PembimbingScreen> {
 
           Container(
             child: TextField(
-              style: TextStyle(
+              style: const TextStyle(
                   height: 1
               ),
               decoration: InputDecoration(
-                prefixIcon: Icon(Icons.search),
+                prefixIcon: const Icon(Icons.search),
                 border: OutlineInputBorder(
                   borderRadius: BorderRadius.circular(12.0),
                 ),
@@ -51,7 +49,7 @@ class _PembimbingScreenState extends State<PembimbingScreen> {
                   onPressed: () {
                     Navigator.pushNamed(context, "/tambah-pembimbing");
                   },
-                  child: Text("+ Tambah Data")
+                  child: const Text("+ Tambah Data")
               ),
             ],
           ),
@@ -101,33 +99,33 @@ class _PembimbingScreenState extends State<PembimbingScreen> {
                   _generateRowDataPoint(Icons.calendar_view_day_rounded, pembimbing.NIDN),
                   _generateRowDataPoint(Icons.transgender_rounded, pembimbing.jenisKelamin),
 
-                  SizedBox(
+                  const SizedBox(
                     height: 4,
                   ),
-                  Divider(
+                  const Divider(
                     height: 1,
                     color: Colors.black,
                     thickness: 0.8,
                   ),
-                  SizedBox(
+                  const SizedBox(
                     height: 4,
                   ),
                   Text('"${pembimbing.keahlian}"', textAlign: TextAlign.start,),
-                  SizedBox(
+                  const SizedBox(
                     height: 4,
                   ),
 
                   Row(
                     children: [
                       Container(
-                        padding: EdgeInsets.symmetric(vertical: 8, horizontal: 10),
+                        padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 10),
                         decoration: BoxDecoration(
                             borderRadius: BorderRadius.circular(12),
                             color: Colors.amber[200]
                         ),
                         child: Text(
                           "${pembimbing.kuota.toString()} kuota tersedia",
-                          style: TextStyle(
+                          style: const TextStyle(
                             fontFamily: "Montserrat-SemiBold",
                             letterSpacing: -0.5,
                           ),
@@ -139,7 +137,7 @@ class _PembimbingScreenState extends State<PembimbingScreen> {
                           Navigator.pushNamed(context, "/pembimbing-update-screen", arguments: pembimbing);
                         },
 
-                        icon: Icon(Icons.edit_note_outlined),
+                        icon: const Icon(Icons.edit_note_outlined),
 
                       ),
                       IconButton.filled(
@@ -198,7 +196,7 @@ class _PembimbingScreenState extends State<PembimbingScreen> {
                         //   desc: "Apakah anda yakin ingin menghapus data pengajuan mahasiswa ini?"
                         // ).show();
                         // },
-                        icon: Icon(Icons.delete_outline_sharp),
+                        icon: const Icon(Icons.delete_outline_sharp),
                       )
                     ],
                   )
@@ -216,12 +214,12 @@ class _PembimbingScreenState extends State<PembimbingScreen> {
     return Row(
       children: [
         Icon(icon, size: 15,),
-        SizedBox(
+        const SizedBox(
           width: 3,
         ),
         Text(
           label,
-          style: TextStyle(
+          style: const TextStyle(
             fontWeight: FontWeight.bold,
             letterSpacing: -0.3,
           ),

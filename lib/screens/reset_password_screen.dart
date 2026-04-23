@@ -18,7 +18,7 @@ class _ResetPasswordState extends State<ResetPassword> {
       resizeToAvoidBottomInset : true,
       backgroundColor: Colors.white,
       body: SingleChildScrollView(
-        padding: EdgeInsets.symmetric(vertical: 104),
+        padding: const EdgeInsets.symmetric(vertical: 104),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           crossAxisAlignment: CrossAxisAlignment.center,
@@ -46,7 +46,7 @@ class _ResetPasswordState extends State<ResetPassword> {
             SizedBox(
               width: 320,
               child: TextField(
-                style: TextStyle(
+                style: const TextStyle(
                     height: 1
                 ),
                 obscureText: passwordVisible,
@@ -78,7 +78,7 @@ class _ResetPasswordState extends State<ResetPassword> {
             SizedBox(
               width: 320,
               child: TextField(
-                style: TextStyle(
+                style: const TextStyle(
                     height: 1
                 ),
                 obscureText: reconfirmPasswordVisible,
@@ -103,7 +103,7 @@ class _ResetPasswordState extends State<ResetPassword> {
               ),
             ),
 
-            SizedBox(
+            const SizedBox(
               height: 24,
             ),
 
@@ -111,6 +111,10 @@ class _ResetPasswordState extends State<ResetPassword> {
               onPressed: (){
                 Navigator.pushReplacementNamed(context, "/login");
               },
+              style: TextButton.styleFrom(
+                  backgroundColor: Colors.black,
+                  fixedSize: const Size(329, 50)
+              ),
               child: const Text(
                 'Reset Password',
                 style: TextStyle(
@@ -119,10 +123,6 @@ class _ResetPasswordState extends State<ResetPassword> {
                   fontWeight: FontWeight.bold,
                   color: Colors.white,
                 ),
-              ),
-              style: TextButton.styleFrom(
-                  backgroundColor: Colors.black,
-                  fixedSize: Size(329, 50)
               ),
             ),
           ],

@@ -1,8 +1,4 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
-import 'package:siptatif_app/datas/models/mahasiswa.dart';
-import 'package:siptatif_app/datas/models/pembimbing.dart';
 import 'package:siptatif_app/datas/models/pembimbing.dart';
 
 class PembimbingUpdateScreen extends StatefulWidget {
@@ -33,7 +29,7 @@ class _PembimbingUpdateScreenState extends State<PembimbingUpdateScreen> {
   Widget contentDetail(Pembimbing pembimbing) {
 
     return SingleChildScrollView(
-      padding: EdgeInsets.symmetric(vertical: 20, horizontal: 20),
+      padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 20),
       child: Column(
 
         children: [
@@ -51,7 +47,7 @@ class _PembimbingUpdateScreenState extends State<PembimbingUpdateScreen> {
               FilledButton(
                   onPressed: () {
                     Navigator.pop(context);
-                  }, child: Text(
+                  }, child: const Text(
                   "Kembali"
               )
               ),
@@ -61,7 +57,7 @@ class _PembimbingUpdateScreenState extends State<PembimbingUpdateScreen> {
               FilledButton(
                   onPressed: () {
                     Navigator.pop(context);
-                  }, child: Text(
+                  }, child: const Text(
                   "Kirim"
               )
               )
@@ -77,12 +73,12 @@ class _PembimbingUpdateScreenState extends State<PembimbingUpdateScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(label, style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17, letterSpacing: -0.5),),
+        Text(label, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 17, letterSpacing: -0.5),),
         const SizedBox(height: 5),
         SizedBox(
           child: TextFormField(
             initialValue: val,
-            style: TextStyle(
+            style: const TextStyle(
                 height: 1
             ),
             decoration: InputDecoration(

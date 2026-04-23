@@ -25,7 +25,7 @@ class _LupaPasswordScreenState extends State<LupaPasswordScreen> {
           children: [
             Center(child: Image.asset("assets/img/siptatif-banner-intro-page.jpg",width: 338,)),
 
-            Container(
+            const SizedBox(
               height: 25,
             ),
 
@@ -39,7 +39,7 @@ class _LupaPasswordScreenState extends State<LupaPasswordScreen> {
               ),
             ),
 
-            Container(
+            const SizedBox(
               height: 25,
             ),
 
@@ -52,9 +52,6 @@ class _LupaPasswordScreenState extends State<LupaPasswordScreen> {
                 SizedBox(
                   width: 243,
                   child: TextField(
-                    style: const TextStyle(
-                        height: 1
-                    ),
                     decoration: InputDecoration(
                       border: OutlineInputBorder(
                         borderRadius: BorderRadius.circular(12.0),
@@ -79,13 +76,13 @@ class _LupaPasswordScreenState extends State<LupaPasswordScreen> {
               height: 15,
             ),
 
-            Container(
+            SizedBox(
               width: 317,
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.start,
                 children: [
                   const Text(
-                      "Didn't receive the reset link? ",
+                      "Didn\'t receive the reset link? ",
                       style: TextStyle(
                           fontSize: 12,
                           fontWeight: FontWeight.w900,
@@ -144,9 +141,11 @@ class _LupaPasswordScreenState extends State<LupaPasswordScreen> {
             ),
 
             TextButton(
-              onPressed: (){
-                Navigator.pop(context);
-              },
+              onPressed: () => Navigator.pop(context),
+              style: TextButton.styleFrom(
+                  backgroundColor: Colors.black,
+                  fixedSize: const Size(329, 50)
+              ),
               child: const Text(
                 'Back To Login Page',
                 style: TextStyle(
@@ -155,10 +154,6 @@ class _LupaPasswordScreenState extends State<LupaPasswordScreen> {
                   fontWeight: FontWeight.bold,
                   color: Colors.white,
                 ),
-              ),
-              style: TextButton.styleFrom(
-                  backgroundColor: Colors.black,
-                  fixedSize: const Size(329, 50)
               ),
             ),
             const SizedBox(

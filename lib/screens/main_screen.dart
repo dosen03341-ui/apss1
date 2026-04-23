@@ -20,10 +20,10 @@ class MainScreen extends StatefulWidget {
 }
 
 class _MainScreenState extends State<MainScreen> {
-  GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();
+  final GlobalKey<ScaffoldState> _scaffoldKey = GlobalKey<ScaffoldState>();
 
-  List<Widget> _widgetBody = [
-    HomeScreen(),
+  final List<Widget> _widgetBody = [
+    const HomeScreen(),
     const MahasiswaScreen(),
     const PengujiScreen(),
     const PembimbingScreen(),
@@ -277,7 +277,7 @@ class _MainScreenState extends State<MainScreen> {
                   TextButton(
                     onPressed: () => Navigator.pop(context, 'Cancel'),
                     style: ButtonStyle(
-                      backgroundColor: MaterialStateProperty.all(Colors.red),
+                      backgroundColor: WidgetStateProperty.all(Colors.red),
                     ),
                     child: const Text('Cancel',
                       style: TextStyle(
@@ -292,7 +292,7 @@ class _MainScreenState extends State<MainScreen> {
                       Navigator.pushReplacementNamed(context, "/login");
                     },
                     style: ButtonStyle(
-                      backgroundColor: MaterialStateProperty.all(Colors.green),
+                      backgroundColor: WidgetStateProperty.all(Colors.green),
                     ),
                     child: const Text('OK',
                       style: TextStyle(
@@ -372,7 +372,7 @@ class _MainScreenState extends State<MainScreen> {
                           },
                           child: CircleAvatar(
                             backgroundImage: AssetImage(
-                                "${userData.profilePict}"
+                                userData.profilePict
                             ),
                             radius: 33,
                           ),
@@ -397,7 +397,7 @@ class _MainScreenState extends State<MainScreen> {
                       style: const TextStyle(color: Colors.black, fontSize: 17, fontWeight: FontWeight.w800, letterSpacing: -0.5),
                     ),
                     Text(
-                      '${userData.email}',
+                      userData.email,
                       style: const TextStyle(color: Colors.black, fontSize: 14, fontWeight: FontWeight.w500, letterSpacing: -0.5),
                     ),
                     Container(
@@ -414,7 +414,7 @@ class _MainScreenState extends State<MainScreen> {
                           children: [
                             const Icon(Icons.pending_actions, size: 20,),
                             Container(width: 7,),
-                            Text('${userData.roles}',
+                            Text(userData.roles,
                               style: const TextStyle(
                                   fontWeight: FontWeight.bold,
                                   letterSpacing: -0.4
@@ -475,7 +475,7 @@ class _MainScreenState extends State<MainScreen> {
                           TextButton(
                             onPressed: () => Navigator.pop(context, 'Cancel'),
                             style: ButtonStyle(
-                              backgroundColor: MaterialStateProperty.all(Colors.red),
+                              backgroundColor: WidgetStateProperty.all(Colors.red),
                             ),
                             child: const Text('Cancel',
                             style: TextStyle(
@@ -490,7 +490,7 @@ class _MainScreenState extends State<MainScreen> {
                               Navigator.pushReplacementNamed(context, "/login");
                             },
                             style: ButtonStyle(
-                              backgroundColor: MaterialStateProperty.all(Colors.green),
+                              backgroundColor: WidgetStateProperty.all(Colors.green),
                             ),
                             child: const Text('OK',
                               style: TextStyle(

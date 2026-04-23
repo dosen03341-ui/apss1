@@ -28,6 +28,8 @@ List<BerandaObject> berandaData = [
 ];
 
 class HomeScreen extends StatefulWidget {
+  const HomeScreen({super.key});
+
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -39,7 +41,7 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
 
     return SingleChildScrollView(
-      padding: EdgeInsets.only(bottom: 16),
+      padding: const EdgeInsets.only(bottom: 16),
       child: Column(
         children: berandaData.map((ret) => _templateBerandaMahasiswaCard(ret)).toList(),
       ),
@@ -135,13 +137,13 @@ class _HomeScreenState extends State<HomeScreen> {
               Row(
                 crossAxisAlignment: CrossAxisAlignment.end,
                 children: [
-                  Text("${berandaData.nama == 'Mahasiswa' ? '*data perbulan ini' : '*data keseluruhan'}", style: TextStyle(fontStyle: FontStyle.italic, letterSpacing: -0.7, fontSize: 14),),
+                  Text(berandaData.nama == 'Mahasiswa' ? '*data perbulan ini' : '*data keseluruhan', style: const TextStyle(fontStyle: FontStyle.italic, letterSpacing: -0.7, fontSize: 14),),
                   const Spacer(),
 
                   InkWell(
                     onTap: () {
                     },
-                    child: Row(
+                    child: const Row(
                       children: [
                         Text(
                           "cek list detail",

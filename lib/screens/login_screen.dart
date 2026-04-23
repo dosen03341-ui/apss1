@@ -17,12 +17,12 @@ class _LoginScreenState extends State<LoginScreen> {
       resizeToAvoidBottomInset : true,
       backgroundColor: Colors.white,
       body: SingleChildScrollView(
-        padding: EdgeInsets.symmetric(vertical: 67),
+        padding: const EdgeInsets.symmetric(vertical: 67),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            Center(child: Image.asset("assets/img/siptatif-banner-intro-page.jpg",width: 338,)),
+            Center(child: Image.asset("assets/img/logo-unpam.png",width: 338,)),
         
             Container(
               height: 25,
@@ -45,7 +45,7 @@ class _LoginScreenState extends State<LoginScreen> {
             SizedBox(
               width: 320,
               child: TextField(
-                  style: TextStyle(
+                  style: const TextStyle(
                       height: 1
                   ),
                   decoration: InputDecoration(
@@ -64,7 +64,7 @@ class _LoginScreenState extends State<LoginScreen> {
             SizedBox(
               width: 320,
               child: TextField(
-                style: TextStyle(
+                style: const TextStyle(
                   height: 1
                 ),
                 obscureText: passwordVisible,
@@ -89,7 +89,7 @@ class _LoginScreenState extends State<LoginScreen> {
               ),
             ),
         
-            SizedBox(
+            const SizedBox(
               height: 13,
             ),
             Container(
@@ -99,7 +99,7 @@ class _LoginScreenState extends State<LoginScreen> {
                 onTap: () {
                   Navigator.pushNamed(context, "/lupa-password");
                 },
-                child: Text(
+                child: const Text(
                   "Lupa Password?",
                   style: TextStyle(
                     fontFamily: "Montserrat-SemiBold",
@@ -110,11 +110,11 @@ class _LoginScreenState extends State<LoginScreen> {
                 ),
               ),
             ),
-            SizedBox(
+            const SizedBox(
               width: 30,
             ),
         
-            SizedBox(
+            const SizedBox(
               height: 24,
             ),
         
@@ -122,6 +122,10 @@ class _LoginScreenState extends State<LoginScreen> {
               onPressed: (){
                 Navigator.pushReplacementNamed(context, "/main");
               },
+              style: TextButton.styleFrom(
+                backgroundColor: Colors.black,
+                fixedSize: const Size(329, 50)
+              ),
               child: const Text(
               'LOGIN',
               style: TextStyle(
@@ -131,18 +135,14 @@ class _LoginScreenState extends State<LoginScreen> {
                 color: Colors.white,
               ),
             ),
-              style: TextButton.styleFrom(
-                backgroundColor: Colors.black,
-                fixedSize: Size(329, 50)
-              ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 47,
             ),
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                Text(
+                const Text(
                     "Belum ada akun? ",
                     style: TextStyle(
                         fontSize: 15,
@@ -154,7 +154,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   onTap: (){
                     Navigator.pushNamed(context, "/register");
                   },
-                  child: Text(
+                  child: const Text(
                       "Daftar Disini",
                       style: TextStyle(
                           fontFamily: "Montserrat-Bold",
@@ -168,7 +168,7 @@ class _LoginScreenState extends State<LoginScreen> {
               ],
             ),
         
-            SizedBox(
+            const SizedBox(
               height: 5,
             ),
         

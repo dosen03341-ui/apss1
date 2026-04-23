@@ -1,6 +1,4 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/widgets.dart';
 
 class PembimbingTambahScreen extends StatefulWidget {
   const PembimbingTambahScreen({super.key});
@@ -26,7 +24,7 @@ class _PembimbingTambahScreenState extends State<PembimbingTambahScreen> {
   Widget contentDetail() {
 
     return SingleChildScrollView(
-      padding: EdgeInsets.symmetric(vertical: 20, horizontal: 20),
+      padding: const EdgeInsets.symmetric(vertical: 20, horizontal: 20),
       child: Column(
 
         children: [
@@ -44,7 +42,7 @@ class _PembimbingTambahScreenState extends State<PembimbingTambahScreen> {
               FilledButton(
                   onPressed: () {
                     Navigator.pop(context);
-                  }, child: Text(
+                  }, child: const Text(
                   "Kembali"
               )
               ),
@@ -54,7 +52,7 @@ class _PembimbingTambahScreenState extends State<PembimbingTambahScreen> {
               FilledButton(
                   onPressed: () {
                     Navigator.pop(context);
-                  }, child: Text(
+                  }, child: const Text(
                   "Kirim"
               )
               )
@@ -70,11 +68,11 @@ class _PembimbingTambahScreenState extends State<PembimbingTambahScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(label, style: TextStyle(fontWeight: FontWeight.bold, fontSize: 17, letterSpacing: -0.5),),
+        Text(label, style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 17, letterSpacing: -0.5),),
         const SizedBox(height: 5),
         SizedBox(
           child: TextField(
-            style: TextStyle(
+            style: const TextStyle(
                 height: 1
             ),
             decoration: InputDecoration(
